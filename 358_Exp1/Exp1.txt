@@ -1,0 +1,199 @@
+Microsoft Windows [Version 10.0.26300.10251]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\Shivansh Mishra>ipconfig
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::e2ac:e274:38bb:c69%10
+   IPv4 Address. . . . . . . . . . . : 172.19.55.189
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Default Gateway . . . . . . . . . : 172.19.0.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\Shivansh Mishra>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : Coco
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Ethernet adapter Ethernet 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : ExpressVPN TAP Adapter
+   Physical Address. . . . . . . . . : 00-FF-F2-A6-51-DE
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Unknown adapter Local Area Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : ExpressVPN TUN Driver
+   Physical Address. . . . . . . . . :
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 1:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter
+   Physical Address. . . . . . . . . : 12-B1-DF-B7-1E-CF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 2:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #2
+   Physical Address. . . . . . . . . : 12-B1-DF-B7-0E-DF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : MediaTek Wi-Fi 6E MT7922 (RZ616) 160MHz PCIe Adapter
+   Physical Address. . . . . . . . . : 10-B1-DF-B7-3E-EF
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::e2ac:e274:38bb:c69%10(Preferred)
+   IPv4 Address. . . . . . . . . . . : 172.19.55.189(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.192.0
+   Lease Obtained. . . . . . . . . . : 19 December 2026 09:55:34
+   Lease Expires . . . . . . . . . . : 19 December 2026 12:51:39
+   Default Gateway . . . . . . . . . : 172.19.0.1
+   DHCP Server . . . . . . . . . . . : 172.19.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 135311839
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-2B-0D-0C-44-7C-57-58-67-F8-73
+   DNS Servers . . . . . . . . . . . : 8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 10-B1-DF-B7-3E-F0
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Ethernet adapter Ethernet:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek Gaming GbE Family Controller
+   Physical Address. . . . . . . . . : 7C-57-58-67-F8-73
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\Shivansh Mishra>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\Shivansh Mishra>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Request timed out.
+Reply from 8.8.8.8: bytes=32 time=529ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=316ms TTL=115
+Reply from 8.8.8.8: bytes=32 time=3754ms TTL=115
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 316ms, Maximum = 3754ms, Average = 1533ms
+
+C:\Users\Shivansh Mishra>nslookup google.com
+Server:  dns.google
+Address:  8.8.8.8
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:101f::64
+          2404:6800:4000:101f::8b
+          2404:6800:4000:101f::66
+          2404:6800:4000:101f::71
+          192.178.174.138
+          192.178.174.101
+          192.178.174.113
+          192.178.174.139
+          192.178.174.100
+          192.178.174.102
+
+
+C:\Users\Shivansh Mishra>tracert google.com
+
+Tracing route to google.com [192.178.174.101]
+over a maximum of 30 hops:
+
+  1    27 ms    13 ms    36 ms  172.19.0.1
+  2    30 ms    19 ms    10 ms  static-14-192-0-209.ctrls.in [14.192.0.209]
+  3  1871 ms  1111 ms    14 ms  198.18.54.12
+  4   151 ms  1801 ms     *     10.127.45.34
+  5     *        *        *     Request timed out.
+  6    21 ms    18 ms   181 ms  198.18.5.243
+  7    56 ms   309 ms  1140 ms  198.19.76.6
+  8    63 ms    46 ms    71 ms  142.250.174.44
+  9    21 ms    19 ms    39 ms  lcbomo-in-f101.1e100.net [192.178.174.101]
+
+Trace complete.
+
+C:\Users\Shivansh Mishra>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+N/A                 Media disconnected
+00-FF-F2-A6-51-DE   Media disconnected
+7C-57-58-67-F8-73   Media disconnected
+10-B1-DF-B7-3E-EF   \Device\Tcpip_{4751F9D5-E4EC-484C-80AA-0472895A47DA}
+10-B1-DF-B7-3E-F0   Media disconnected
